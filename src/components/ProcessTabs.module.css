@@ -1,0 +1,106 @@
+.wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #141c26;
+  margin-bottom: 50px;
+}
+
+
+.container {
+  display: flex;
+  gap: 50px;
+}
+
+
+.sidebar {
+  width: 330px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.tabButton {
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 18px;
+  padding-bottom: 8px;
+  cursor: pointer;
+  color: #555;
+  border-bottom: 1px solid #eee;
+  transition: 0.3s ease;
+}
+
+.tabButton:hover {
+  color: #2f80ed;
+}
+
+.active {
+  color: #2f80ed;
+  font-weight: 600;
+  border-bottom: 2px solid #2f80ed;
+}
+
+
+.contentArea {
+  flex: 1;
+  background: #fafcff;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.icon {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.contentTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.contentText {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+
+@media (max-width: 850px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 15px;
+  }
+
+  .tabButton {
+    white-space: nowrap;
+    border-bottom: none;
+    padding: 6px 12px;
+  }
+
+  .active {
+    border-bottom: none;
+    border-radius: 20px;
+    background: #e8f2ff;
+    padding: 6px 12px;
+  }
+
+  .contentArea {
+    margin-top: 20px;
+  }
+}

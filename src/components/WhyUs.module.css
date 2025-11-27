@@ -1,0 +1,71 @@
+.wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #121212;
+}
+
+.highlight {
+  color: #1b52ff;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 50px;
+}
+
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 50px;
+  justify-content: center;
+}
+
+
+.card {
+  width: 330px;
+  text-align: center;
+}
+
+
+.icon {
+  width: 35px;
+  height: 35px;
+  margin-bottom: 15px;
+}
+
+
+.featureTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #121212;
+}
+
+
+.description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 26px;
+  }
+
+  .card {
+    width: 100%;
+  }
+}

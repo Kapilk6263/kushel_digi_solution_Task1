@@ -1,0 +1,84 @@
+/* ---- Wrapper ---- */
+.wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* ---- Headings ---- */
+.headingWrapper {
+  margin-bottom: 40px;
+}
+
+.subHeading {
+  font-size: 16px;
+  color: #2463eb;
+  margin-bottom: 6px;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* ---- Flex Layout ---- */
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+/* ---- Individual Card ---- */
+.card {
+  width: 350px;
+  border: 1px solid #d7e3f7;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: left;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0px 6px 25px rgba(0, 0, 0, 0.07);
+  transform: translateY(-4px);
+}
+
+/* ---- Logo ---- */
+.logo {
+  width: 150px;
+  height: auto;
+  margin-bottom: 14px;
+}
+
+/* ---- Typography ---- */
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.description {
+  font-size: 15px;
+  color: #535b64;
+  line-height: 1.5;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 26px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .logo {
+    width: 120px;
+  }
+}

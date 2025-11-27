@@ -1,0 +1,129 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.container {
+  background: #0b56f0;
+  border-radius: 20px;
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  color: white;
+  overflow: hidden;
+}
+
+
+.left {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.left h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.left p {
+  opacity: 0.9;
+}
+
+
+.callBox {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.callBox h3 {
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+
+.form {
+  flex: 1;
+  background: rgba(255,255,255,0.12);
+  padding: 50px;
+  border-left: 1px dashed rgba(255,255,255,0.4);
+  border-radius: 0 20px 20px 0;
+}
+
+.formTitle {
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.35);
+  color: white;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+textarea {
+  resize: none;
+}
+
+::placeholder {
+  color: #d8e3ff;
+}
+
+
+.phoneField select {
+  width: 100px;
+  padding: 14px;
+  background: rgba(255,255,255,0.35);
+  color: white;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+
+.submitBtn {
+  width: 100%;
+  padding: 16px;
+  background: white;
+  color: #0b56f0;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.submitBtn:hover {
+  background: #dbe8ff;
+}
+
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .form {
+    border-left: none;
+    border-top: 1px dashed rgba(255,255,255,0.4);
+  }
+}
